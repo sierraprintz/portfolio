@@ -1,14 +1,13 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Sierra Printz 👋
 
-**(Your major) student · Future data analyst**
+**Business Analytics & Management student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
 
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I'm double majoring in Business Analytics & Management, I also have a minor in Management Information Systems. Outside of class, I like to go thrifting, listen to music and hangout with my family and friends. One day I would like to work as a data analyst or honestly anything in the business world.
 
 ## My skills
 
@@ -17,10 +16,10 @@
 | Skill | My level (1–5) |
 | --- | --- |
 | Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Python | 3 |
+| Data visualization | 4 |
+| Machine learning | 2 |
+| Presenting to a team | 4 |
 
 ## My projects
 
@@ -29,4 +28,4 @@
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: https://www.linkedin.com/in/sierraprintz/
