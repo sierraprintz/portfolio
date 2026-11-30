@@ -1,9 +1,10 @@
+
 # Hi, I'm Sierra Printz 👋
 
 **Business Analytics & Management student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-
+<img width="200" height="200" alt="images" src="https://github.com/user-attachments/assets/f7cfb13f-0271-4788-b5a0-042df369cfdc" />
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
