@@ -10,17 +10,7 @@
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
 I'm double majoring in Business Analytics & Management, I also have a minor in Management Information Systems. Outside of class, I like to go thrifting, listen to music and hangout with my family and friends. One day I would like to work as a data analyst or honestly anything in the business world.
 
-## My skills
 
-<!-- Mission 1: change each number. 1 = just starting, 5 = expert. -->
-
-| Skill | My level (1–5) |
-| --- | --- |
-| Excel | 3 |
-| Python | 3 |
-| Data visualization | 4 |
-| Machine learning | 2 |
-| Presenting to a team | 4 |
 
 ## My projects
 
