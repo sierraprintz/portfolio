@@ -26,7 +26,7 @@ I'm double majoring in Business Analytics & Management, I also have a minor in M
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
-
+- [My second project](projects/project-2.md)
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/sierraprintz/
